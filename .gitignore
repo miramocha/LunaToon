@@ -105,3 +105,11 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+# Local sandbox — throwaway experiments (see Assets/Sandbox/README.md)
+/[Aa]ssets/Sandbox/*
+!/[Aa]ssets/Sandbox/README.md
+!/[Aa]ssets/Sandbox/README.md.meta
+
+# Unity MCP — machine-local unity.exe path
+.cursor/mcp.json

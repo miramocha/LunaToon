@@ -1,0 +1,15 @@
+{
+  "sandboxIsolation": {
+    "rule": "unity-sandbox-isolation.mdc",
+    "sandboxRoot": "Assets/Sandbox",
+    "scanPathGlobs": [
+      "Assets/Scripts/**/*.cs",
+      "Assets/Shaders/**",
+      "Assets/Materials/**",
+      "Assets/Tests/**/*.cs",
+      "Assets/Scenes/**",
+      "Assets/Settings/**",
+      "Assets/**/*.asmdef"
+    ]
+  }
+}
